@@ -2,6 +2,13 @@ const express = require("express");
 const cors = require("cors");
 require("dotenv").config();
 
+const connectDB = require("./db");
+connectDB();
+
+const Patient = require("./models/Patient");
+const Doctor = require("./models/Doctor");
+const Appointment = require("./models/Appointment");
+
 const requestLogger = require("./middleware/requestLogger");
 const errorHandler = require("./middleware/errorHandler");
 
