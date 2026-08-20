@@ -25,7 +25,7 @@ function DoctorsPage() {
   if (error) return <p>Error: {error}</p>;
 
   return (
-    <div>
+    <div className="page-content">
       <h1>Our Doctors</h1>
       {data.map((doc) => (
         <div key={doc.id} className="appointment-card">

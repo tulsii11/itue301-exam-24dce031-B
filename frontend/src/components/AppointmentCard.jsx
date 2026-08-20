@@ -10,7 +10,7 @@ function AppointmentCard({ patientName, doctorName, date, timeSlot, status }) {
       <p><strong>Doctor:</strong> {doctorName}</p>
       <p><strong>Date:</strong> {date}</p>
       <p><strong>Time Slot:</strong> {timeSlot}</p>
-      <p className={statusClass}><strong>Status:</strong> {status}</p>
+      <p><strong>Status:</strong> <span className={statusClass}>{status}</span></p>
     </div>
   );
 }

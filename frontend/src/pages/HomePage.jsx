@@ -8,11 +8,19 @@ function HomePage() {
   ];
 
   return (
-    <div>
-      <h1>MedCare Plus — Appointments</h1>
-      {sampleAppointments.map((appt, idx) => (
-        <AppointmentCard key={idx} {...appt} />
-      ))}
+    <div className="page-content">
+      <section className="hero">
+        <div className="hero-logo">➕</div>
+        <h1 className="hero-title">MedCare Plus</h1>
+        <p className="hero-tagline">Your health, our priority — book appointments with ease.</p>
+      </section>
+
+      <section>
+        <h2 className="section-heading">Recent Appointments</h2>
+        {sampleAppointments.map((appt, idx) => (
+          <AppointmentCard key={idx} {...appt} />
+        ))}
+      </section>
     </div>
   );
 }

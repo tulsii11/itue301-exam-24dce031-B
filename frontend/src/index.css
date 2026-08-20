@@ -1,4 +1,173 @@
-.status.confirmed { color: green; font-weight: bold; }
-.status.pending { color: orange; font-weight: bold; }
-.status.cancelled { color: red; font-weight: bold; }
-.appointment-card { border: 1px solid #ccc; padding: 10px; margin: 10px 0; border-radius: 6px; }
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #222;
+}
+
+h1 {
+  color: #1a3c5e;
+  margin-bottom: 20px;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #1a3c5e;
+  padding: 14px 0;
+  width: 100%;
+}
+
+.nav-inner {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 10px;
+}
+
+.nav-pill {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.12);
+  transition: background-color 0.15s ease;
+}
+
+.nav-pill:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+}
+/* Page container */
+#root {
+  width: 100%;
+}
+
+.page-content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+}
+
+/* Appointment / doctor cards */
+.appointment-card {
+  background: #ffffff;
+  border: 1px solid #dde3ea;
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin: 14px 0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.appointment-card p {
+  margin: 6px 0;
+  font-size: 15px;
+}
+
+/* Status badges */
+.status {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status.confirmed {
+  background-color: #e3f6e8;
+  color: #1e7d34;
+}
+
+.status.pending {
+  background-color: #fff6e0;
+  color: #a3690b;
+}
+
+.status.cancelled {
+  background-color: #fde8e8;
+  color: #c0392b;
+}
+
+/* Booking form */
+form {
+  background: #ffffff;
+  border: 1px solid #dde3ea;
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 400px;
+}
+
+form input {
+  padding: 10px 12px;
+  border: 1px solid #ccd3da;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+form button {
+  background-color: #1a3c5e;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+form button:hover {
+  background-color: #14304a;
+}
+
+.hero {
+  text-align: center;
+  padding: 50px 20px 40px;
+  background: linear-gradient(135deg, #1a3c5e, #2c5c8a);
+  border-radius: 12px;
+  color: white;
+  margin-bottom: 30px;
+}
+
+.hero-logo {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero-title {
+  color: white;
+  font-size: 32px;
+  margin: 0 0 8px;
+}
+
+.hero-tagline {
+  font-size: 16px;
+  color: #dce6f0;
+  margin: 0;
+}
+
+.section-heading {
+  color: #1a3c5e;
+  font-size: 20px;
+  margin-bottom: 12px;
+}

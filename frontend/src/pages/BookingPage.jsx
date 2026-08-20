@@ -21,7 +21,7 @@ function BookingPage() {
   };
 
   return (
-    <div>
+    <div className="page-content">
       <h1>Book an Appointment</h1>
       <form onSubmit={handleSubmit}>
         <input name="patientName" placeholder="Patient Name" value={formData.patientName} onChange={handleChange} />
